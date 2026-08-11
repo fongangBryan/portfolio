@@ -15,7 +15,7 @@ function Sidebar({ isOpen, onToggle }) {
 
         <div className="info-content">
           <h1 className="name">Bryan Fongang</h1>
-          <p className="title">Développeur Web</p>
+          <p className="title">Développeur FullStack & Alternant DevOps</p>
         </div>
 
         <button className="info-more-btn" onClick={onToggle}>
@@ -34,8 +34,8 @@ function Sidebar({ isOpen, onToggle }) {
             </div>
             <div className="contact-info">
               <p className="contact-title">Email</p>
-              <a href="mailto:fongangbryan15@gmail.com" className="contact-link">
-                fongangbryan15@gmail.com
+              <a href="mailto:pol.fongang@gmail.com" className="contact-link">
+                pol.fongang@gmail.com
               </a>
             </div>
           </li>
@@ -58,7 +58,7 @@ function Sidebar({ isOpen, onToggle }) {
             </div>
             <div className="contact-info">
               <p className="contact-title">Localisation</p>
-              <address>80000 Amiens</address>
+              <address>Cergy, Île-de-France</address>
             </div>
           </li>
         </ul>

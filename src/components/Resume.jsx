@@ -3,38 +3,49 @@ import './Resume.css'
 
 const education = [
   {
-    title: 'Informatique — ECOLE-IT Amiens',
-    period: '11/2025 – En cours',
-    description: 'Automatisation CI/CD et déploiement. Optimisation des APIs, gestion de données, Business Intelligence et tests.',
+    title: 'Mastère DevOps MLOps — ESSIN, Paris',
+    period: '2026 – 2027',
+    description: 'Formation en alternance alliant Cloud (AWS, Azure, GCP), automatisation CI/CD (Jenkins, GitLab CI, Docker, Kubernetes, Ansible, Terraform) et MLOps (MLflow, Kubeflow, Prometheus/Grafana).',
   },
   {
-    title: 'Licence professionnelle Informatique — IUSJ Cameroun',
-    period: '09/2022 – 07/2025',
-    description: 'Langages : Python, Java, PHP, C. Frameworks : Django, Angular, SpringBoot. Projets académiques variés en développement web et logiciel.',
+    title: 'Bachelor Administration DevOps & Développement Full Stack — École-IT, Amiens',
+    period: '2025 – 2026',
+    description: 'Industrialisation & CI/CD, conteneurisation Docker/Kubernetes, Cloud AWS, automatisation des tests, APIs avancées, gestion de données & Business Intelligence.',
+  },
+  {
+    title: 'Licence professionnelle Conception et Développement d\'Applications — IUSJ',
+    period: '2022 – 2025',
+    description: 'Génie logiciel, développement orienté objet (Java, Python), bases de données PostgreSQL/MySQL, systèmes Linux & réseaux.',
   },
 ]
 
 const experience = [
   {
-    title: 'Stagiaire Développeur — ITIAD (Yaoundé)',
-    period: '04/2025 – 07/2025',
-    description: 'Développement d\'une API REST avec FastAPI et architecture ASGI. Implémentation OCR avec Tesseract pour extraction de données. Intégration d\'un système de reconnaissance faciale.',
+    title: 'Stagiaire Développeur & Industrialisation — TIAG Consulting (Triel-sur-Seine)',
+    period: '02/2026 – 06/2026',
+    description: 'Backend REST FastAPI/SQLAlchemy 2.0/PostgreSQL pour une app d\'arbres généalogiques. Pipeline CI/CD automatisé (build/test/push/déploiement Docker sur EC2), Elastic IP, Security Groups AWS.',
   },
   {
-    title: 'Stagiaire Développeur — MICK-MAQ (Yaoundé)',
+    title: 'Stagiaire Développeur Full Stack & Data — ITIAD (Yaoundé)',
+    period: '04/2025 – 07/2025',
+    description: 'API REST asynchrone pour l\'extraction et l\'analyse automatique de données techniques. Intégration Tesseract OCR et modules de reconnaissance visuelle. Travail en équipe Agile (Scrum).',
+  },
+  {
+    title: 'Stagiaire Développeur Full Stack — MICK-MAQ (Yaoundé)',
     period: '06/2024 – 08/2024',
-    description: 'Application de gestion de pharmacies (SpringBoot + Angular). API RESTful sécurisée avec JWT. Persistence avec Spring Data JPA et Hibernate. UI avec Angular Material.',
+    description: 'Plateforme de gestion (Spring Boot + PostgreSQL). Authentification sécurisée JWT, modélisation et optimisation des requêtes de bases de données relationnelles.',
   },
 ]
 
 const skills = [
-  { name: 'Django / Laravel / Angular', value: 72 },
-  { name: 'FastAPI / API REST', value: 75 },
+  { name: 'CI/CD (GitHub Actions)', value: 75 },
+  { name: 'Docker & Kubernetes', value: 72 },
+  { name: 'AWS (EC2, S3, IAM, RDS)', value: 70 },
+  { name: 'Linux & Bash', value: 75 },
+  { name: 'Prometheus / Grafana', value: 65 },
+  { name: 'Python (FastAPI, Django)', value: 78 },
   { name: 'Java / Spring Boot', value: 68 },
-  { name: 'Python', value: 78 },
-  { name: 'Spring Security / JWT', value: 65 },
-  { name: 'Ionic / Développement Mobile', value: 60 },
-  { name: 'ORM (Hibernate, JPA)', value: 65 },
+  { name: 'TypeScript / Angular / React', value: 70 },
 ]
 
 function TimelineSection({ icon, title, items }) {

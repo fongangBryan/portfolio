@@ -16,7 +16,7 @@ function Contact({ isActive }) {
 
   function handleSubmit(e) {
     e.preventDefault()
-    const mailto = `mailto:fongangbryan15@gmail.com?subject=Contact depuis portfolio - ${encodeURIComponent(form.fullname)}&body=${encodeURIComponent(form.message)}%0A%0A${encodeURIComponent(form.email)}`
+    const mailto = `mailto:pol.fongang@gmail.com?subject=Contact depuis portfolio - ${encodeURIComponent(form.fullname)}&body=${encodeURIComponent(form.message)}%0A%0A${encodeURIComponent(form.email)}`
     window.location.href = mailto
   }
 
@@ -29,11 +29,11 @@ function Contact({ isActive }) {
       <section className="mapbox">
         <figure>
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d82836.17566048782!2d2.2476066!3d49.8941708!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c2d4b05c3c4065%3A0x40af13e816101f0!2sAmiens%2C%20France!5e0!3m2!1sfr!2sfr!4v1700000000000!5m2!1sfr!2sfr"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10502.0!2d2.0669!3d49.0367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e6c9c1c1c1c1c1%3A0x0!2sCergy%2C%20France!5e0!3m2!1sfr!2sfr!4v1700000000000!5m2!1sfr!2sfr"
             width="400"
             height="300"
             loading="lazy"
-            title="Amiens map"
+            title="Cergy map"
           />
         </figure>
       </section>

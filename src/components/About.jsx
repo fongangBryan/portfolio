@@ -1,26 +1,26 @@
-import { FiCode, FiServer, FiSmartphone, FiDatabase } from 'react-icons/fi'
+import { FiGitBranch, FiBox, FiCloud, FiActivity } from 'react-icons/fi'
 import './About.css'
 
 const services = [
   {
-    icon: <FiCode />,
-    title: 'Développement Web',
-    text: 'Conception et développement d\'applications web modernes avec Django, Laravel et Angular.',
+    icon: <FiGitBranch />,
+    title: 'CI/CD & Industrialisation',
+    text: 'Mise en place de pipelines CI/CD avec GitHub Actions : build, tests, packaging et gestion des releases automatisés.',
   },
   {
-    icon: <FiServer />,
-    title: 'API REST',
-    text: 'Conception d\'APIs RESTful robustes avec FastAPI et Spring Boot, sécurisées par JWT.',
+    icon: <FiBox />,
+    title: 'Conteneurisation & Orchestration',
+    text: 'Conteneurisation Docker et orchestration Kubernetes, registres d\'artefacts, Nginx Ingress Controller.',
   },
   {
-    icon: <FiSmartphone />,
-    title: 'Développement Mobile',
-    text: 'Développement d\'applications mobiles cross-platform avec le framework Ionic.',
+    icon: <FiCloud />,
+    title: 'Cloud & Infrastructure as Code',
+    text: 'Déploiements sur AWS (EC2, S3, IAM, RDS), gestion des environnements Dev/Test/Recette, Infrastructure as Code.',
   },
   {
-    icon: <FiDatabase />,
-    title: 'Backend & Base de données',
-    text: 'Gestion de la persistance avec Spring Data JPA, Hibernate et intégration ORM.',
+    icon: <FiActivity />,
+    title: 'Supervision & Développement',
+    text: 'Supervision avec Prometheus/Grafana et développement d\'APIs REST avec FastAPI, Spring Boot et Angular.',
   },
 ]
 
@@ -33,14 +33,16 @@ function About({ isActive }) {
 
       <section className="about-text">
         <p>
-          Étudiant en informatique passionné et déterminé, actuellement en formation à Ecole-IT à Amiens,
-          à la recherche d'une alternance pour contribuer concrètement à des projets techniques innovants et appliquer mes connaissances académiques. Compétences en développement
-          web et intégration de systèmes, avec un intérêt marqué pour les technologies innovantes.
+          Étudiant en Mastère DevOps MLOps à l'ESSIN (Paris), basé à Cergy en Île-de-France, avec 2 années
+          d'expérience professionnelle, je recherche une alternance de 12 à 24 mois à partir de septembre pour
+          intégrer une équipe DevOps. Solide maîtrise de l'industrialisation logicielle (CI/CD avec GitHub Actions,
+          Docker & Kubernetes, supervision Grafana/Prometheus), de Linux et du scripting (Python, Bash).
         </p>
         <p>
-          Sens du travail d'équipe et rigueur dans mon approche, je m'investis pleinement dans chaque projet
-          pour livrer des solutions fonctionnelles, performantes et bien structurées. Mon objectif est de
-          contribuer à des projets ambitieux tout en continuant à monter en compétences.
+          Je combine des compétences d'ingénierie logicielle (Java, Python, APIs REST) avec une appétence forte
+          pour l'automatisation et l'Infrastructure as Code. Rigoureux, adaptable et rodé à la méthodologie Agile
+          (Scrum), je souhaite participer activement au maintien des plateformes et à l'amélioration de la chaîne
+          de livraison.
         </p>
       </section>
 

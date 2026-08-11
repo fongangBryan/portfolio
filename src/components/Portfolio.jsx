@@ -1,9 +1,19 @@
 import { useState } from 'react'
 import { FiEye } from 'react-icons/fi'
 import { IoChevronDown } from 'react-icons/io5'
+import geneaTreeImg from '../assets/genealogie-app.png'
 import './Portfolio.css'
 
 const projects = [
+  {
+    title: 'Application d\'arbres généalogiques',
+    category: 'devops',
+    categoryLabel: 'DevOps & Cloud',
+    tags: ['FastAPI', 'Angular', 'Docker', 'AWS EC2', 'CI/CD'],
+    description: 'App web de création et visualisation d\'arbres généalogiques : backend FastAPI/SQLAlchemy/PostgreSQL, frontend Angular, pipeline CI/CD Docker déployé sur AWS EC2. Réalisé en stage chez TIAG Consulting.',
+    link: 'https://genealogie-app.com',
+    image: geneaTreeImg,
+  },
   {
     title: 'API REST + OCR + Reconnaissance faciale',
     category: 'api',
@@ -24,6 +34,7 @@ const projects = [
 
 const FILTERS = [
   { label: 'All', value: 'all' },
+  { label: 'DevOps & Cloud', value: 'devops' },
   { label: 'API & Backend', value: 'api' },
   { label: 'Web Development', value: 'web' },
 ]
@@ -95,13 +106,17 @@ function Portfolio({ isActive }) {
                   <div className="project-item-icon-box">
                     <FiEye />
                   </div>
-                  <div className="project-placeholder">
-                    <div className="project-tags">
-                      {project.tags.map(tag => (
-                        <span key={tag} className="project-tag">{tag}</span>
-                      ))}
+                  {project.image ? (
+                    <img src={project.image} alt={project.title} loading="lazy" />
+                  ) : (
+                    <div className="project-placeholder">
+                      <div className="project-tags">
+                        {project.tags.map(tag => (
+                          <span key={tag} className="project-tag">{tag}</span>
+                        ))}
+                      </div>
                     </div>
-                  </div>
+                  )}
                 </figure>
                 <h3 className="project-title">{project.title}</h3>
                 <p className="project-category">{project.categoryLabel}</p>
