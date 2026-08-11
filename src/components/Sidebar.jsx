@@ -1,4 +1,4 @@
-import { FiMail, FiPhone, FiMapPin } from 'react-icons/fi'
+import { FiMail, FiPhone, FiMapPin, FiDownload } from 'react-icons/fi'
 import { FaGithub } from 'react-icons/fa'
 import { FaLinkedin } from "react-icons/fa";
 import { IoChevronDown } from 'react-icons/io5'
@@ -87,6 +87,15 @@ function Sidebar({ isOpen, onToggle }) {
             </a>
           </li>
         </ul>
+
+        <a
+          href="/Bryan_Fongang_CV_DevOps.pdf"
+          download="Bryan_Fongang_CV_DevOps.pdf"
+          className="cv-download-btn"
+        >
+          <FiDownload />
+          <span>Télécharger mon CV</span>
+        </a>
       </div>
     </aside>
   )

@@ -160,6 +160,43 @@
   color: var(--light-gray);
 }
 
+.cv-download-btn {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: var(--border-gradient-onyx);
+  color: var(--orange-yellow-crayola);
+  font-size: var(--fs7);
+  font-weight: var(--fw500);
+  border-radius: 14px;
+  box-shadow: var(--shadow3);
+  z-index: 1;
+  transition: var(--transition1);
+}
+
+.cv-download-btn::before {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  background: var(--bg-gradient-jet);
+  border-radius: inherit;
+  z-index: -1;
+  transition: var(--transition1);
+}
+
+.cv-download-btn:hover {
+  background: var(--bg-gradient-yellow1);
+}
+
+.cv-download-btn:hover::before {
+  background: var(--bg-gradient-yellow2);
+}
+
 @media (min-width: 580px) {
   .sidebar {
     max-height: 180px;
