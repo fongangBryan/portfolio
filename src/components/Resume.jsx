@@ -4,7 +4,7 @@ import './Resume.css'
 const education = [
   {
     title: 'Mastère DevOps MLOps — ESSIN, Paris',
-    period: '2026 – 2027',
+    period: '2026 – 2028',
     description: 'Formation en alternance alliant Cloud (AWS, Azure, GCP), automatisation CI/CD (Jenkins, GitLab CI, Docker, Kubernetes, Ansible, Terraform) et MLOps (MLflow, Kubeflow, Prometheus/Grafana).',
   },
   {
