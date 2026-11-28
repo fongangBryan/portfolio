@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { FiEye } from 'react-icons/fi'
 import { IoChevronDown } from 'react-icons/io5'
 import geneaTreeImg from '../assets/genealogie-app.png'
+import mercierDataImg from '../assets/Mercier data.png'
+import carnetDeNoteImg from '../assets/carnet de note.png'
 import './Portfolio.css'
 
 const projects = [
@@ -15,20 +17,22 @@ const projects = [
     image: geneaTreeImg,
   },
   {
-    title: 'API REST + OCR + Reconnaissance faciale',
+    title: 'Mercier Data — Plateforme de données',
     category: 'api',
     categoryLabel: 'API & Backend',
-    tags: ['FastAPI', 'Python', 'Tesseract', 'ASGI'],
-    description: 'API REST avec FastAPI, OCR via Tesseract et reconnaissance faciale. Réalisé en stage chez ITIAD.',
-    link: 'https://github.com/fongangBryan',
+    tags: ['Python', 'FastAPI', 'SQLite', 'Java', 'Docker'],
+    description: 'Plateforme data pour une marque de vêtements : ingestion des ventes, contrôles qualité, entrepôt en schéma en étoile, dashboard FastAPI/Jinja2 et API JSON avec droits par magasin. Moteur de remise en Java (JPype).',
+    link: 'https://github.com/fongangBryan/Mercier-Data',
+    image: mercierDataImg,
   },
   {
-    title: 'Gestion de pharmacies',
-    category: 'web',
-    categoryLabel: 'Web Development',
-    tags: ['Spring Boot', 'Angular', 'JWT', 'Hibernate'],
-    description: 'Application full-stack de gestion de pharmacies avec SpringBoot + Angular, sécurisée par JWT.',
-    link: 'https://github.com/fongangBryan',
+    title: 'Carnet de notes',
+    category: 'desktop',
+    categoryLabel: 'Application Desktop',
+    tags: ['Python', 'Tkinter', 'SQLite', 'Docker'],
+    description: 'Application de gestion d\'étudiants, matières et notes : rôles admin/enseignant/étudiant, moyennes pondérées, classement, statistiques, export CSV et relevés HTML/PDF. Conteneurisée avec Docker + noVNC.',
+    link: 'https://github.com/fongangBryan/Carnet-de-note',
+    image: carnetDeNoteImg,
   },
 ]
 
@@ -36,7 +40,7 @@ const FILTERS = [
   { label: 'All', value: 'all' },
   { label: 'DevOps & Cloud', value: 'devops' },
   { label: 'API & Backend', value: 'api' },
-  { label: 'Web Development', value: 'web' },
+  { label: 'Application Desktop', value: 'desktop' },
 ]
 
 function Portfolio({ isActive }) {

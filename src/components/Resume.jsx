@@ -45,6 +45,7 @@ const skills = [
   { name: 'Prometheus / Grafana', value: 65 },
   { name: 'Python (FastAPI, Django)', value: 78 },
   { name: 'Java / Spring Boot', value: 68 },
+  { name: 'PHP / Laravel', value: 65 },
   { name: 'TypeScript / Angular / React', value: 70 },
 ]
 

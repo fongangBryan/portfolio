@@ -89,8 +89,8 @@ function Sidebar({ isOpen, onToggle }) {
         </ul>
 
         <a
-          href="/Bryan_Fongang_CV_DevOps.pdf"
-          download="Bryan_Fongang_CV_DevOps.pdf"
+          href="/CV_BRYAN_FONGANG.pdf"
+          download="CV_BRYAN_FONGANG.pdf"
           className="cv-download-btn"
         >
           <FiDownload />
